@@ -1,6 +1,6 @@
 # AI Agent-Based Verification of Rule-Content Consistency in Augmented Reality
 
-This is the official repository of the paper **"AI Agent-Based Verification of Rule-Content Consistency in Augmented Reality"**, submitted to **IEEE VR 2027**. The repository contains the implementation of our agent-based adaptive verification framework, the evaluation scenarios, and the associated annotations.
+This is the official repository of the paper **"AI Agent-Based Verification of Rule-Content Consistency in Augmented Reality"**, submitted to **IEEE VR 2027** and has been conditionally accepted. The repository contains the implementation of our agent-based adaptive verification framework, the evaluation scenarios, and the associated annotations.
 
 The evaluation dataset is included directly in this repository under [`/dataset`](./dataset).
 
